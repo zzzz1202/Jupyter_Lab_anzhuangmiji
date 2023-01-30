@@ -1,7 +1,7 @@
 {
   "name": "Jupyter Lab 安装秘籍💫",
-  "description": "",
-  "version": "0.0.2",
+  "description": "数据科学必备工具Jupyter Lab，手把手安装教程！",
+  "version": "0.0.1",
   "main": "main",
   "input": "src",
   "output": "out",
