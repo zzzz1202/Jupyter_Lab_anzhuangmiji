@@ -1,0 +1,306 @@
+$schema: Dialog
+
+对话:
+  标题: Jupyter Lab 安装
+  人物列表:
+    - 姓名: 吴枫
+      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+        
+  大纲列表:
+
+
+    - 标题: 1. 安装 Jupyter Lab
+      等级: 2
+    - 标题: 2. 打开 Jupyter Lab
+      等级: 2
+    - 标题: 3. 汉化 Jupyter Lab
+      等级: 2
+    - 标题: 4. 认识 Jupyter Lab
+      等级: 2
+    - 标题: 5. 使用 Jupyter Lab 运行代码
+      等级: 2
+
+
+  内容:
+
+  - 发言:
+       谁: 吴枫
+       说:
+        - 在安装 Jupyter Lab 之前，我们需要先在电脑上安装好 Python 。
+        - 你安装好了吗？
+  - 单选:
+      选项:
+        - 安装好了
+        - 没有
+
+    #如果不需要分支功能可以不添加下方匹配语法
+  - 匹配:
+    - 模式: 安装好了
+      内容:
+        - 发言:
+            谁: 吴枫
+            说:
+            - 好的，那我们可以开始安装 Jupyter Lab 了。
+    
+    - 模式: 没有
+      内容:
+        - 发言:
+            谁: 吴枫
+            说:
+            - 别担心，我早就在【吴枫和他的朋友】订阅平台为你准备好了。
+            - 打开【两行代码让计算机说话】这个案例，你就能学会 Python 的安装。(案例中的 VSCode 无需安装)
+            - 快去吧，安装好 Python 后，我们才能安装 Jupyter Lab。
+            - 你现在安装好了吗？
+        - 单选:
+            选项:
+                - 安装好了
+        - 匹配:
+            - 模式: 安装好了
+              内容:
+                - 发言:
+                    谁: 吴枫
+                    说:
+                    - 好的，那我们可以开始安装 Jupyter Lab 了。
+
+  - 大纲:
+      标题: 1. 安装 Jupyter Lab
+      等级: 2
+  - 发言:
+       谁: 吴枫
+       说:
+       - 我们要在终端进行 Jupyter Lab 的安装，首先需要将终端打开。
+  - 图片:
+      地址: https://res.pandateacher.com/5EJPP5SR1672386321699.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - |
+       进入终端后，输入如下安装命令，并按【回车键】开始安装。
+       ```python
+       pip3 install -i https://pypi.tuna.tsinghua.edu.cn/simple jupyterlab
+       ```
+  - 图片:
+      地址: https://res.pandateacher.com/A5VJ3HJP1672386135826.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 安装成功后会如以上小图所示，出现【Succesfully installed】字样。(字体较小，需要认真寻找)
+      - 成功安装后， Jupyter 会默认将工作目录放在安装位置。
+      - 如果你想要把 Jupyter 的工作目录配置到你想要的位置，就可以根据我接下来的步骤操作。
+      - 首先，我们需要生成【配置文件】。
+      - |
+       按之前的步骤，再次打开**终端**并输入如下代码，按【回车键】运行。
+       ```python
+       jupyter lab --generate-config
+       ```
+  - 图片:
+      地址: https://res.pandateacher.com/VP9527ED1672386125638.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 运行后，我们按照终端显示的**文件路径**找到配置文件夹。
+      - 但有时系统会**默认将文件夹隐藏**，如果你找不到它，可以通过快捷键【ctrl+command+.】将它显示出来。
+      - 或者你可以通过下图的方法在**终端**输入指令，将隐藏的文件夹进行显示，并直接打开 finder 。
+  - 图片:
+      地址: https://res.pandateacher.com/AVXLGVQC1672386126568.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 这个【.jupyter】文件夹下的就是**配置文件**了，我们通过【文件编辑】将它打开。
+  - 图片:
+      地址: https://res.pandateacher.com/UPWFT5HI1672386135519.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - |
+       打开文件后，我们在第一行前面【回车】，并粘贴下面的这段代码。
+       ```python
+       c.ServerApp.root_dir = ''
+       ```
+  - 图片:
+      地址: https://res.pandateacher.com/LFVK9YJ21672386135814.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 现在我们找到自己准备的【工作目录】文件，并复制**文件路径**，粘贴到【''】中。
+  - 图片:
+      地址: https://res.pandateacher.com/LFA1MHSJ1672386125896.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 现在就配置完成了，直接关闭文件就能保存。
+
+  - 大纲:
+      标题: 2. 打开 Jupyter Lab
+      等级: 2
+  - 发言:
+       谁: 吴枫
+       说:
+       - 我们要在终端打开它。
+       - |
+        打开终端后，输入如下字段并按回车键运行，就会弹出 Jupyter Lab 的网页。
+        ```python
+        jupyter lab
+        ```
+  - 图片:
+      地址: https://res.pandateacher.com/FKBAOBW71672386125432.png
+  - 发言:
+       谁: 吴枫
+       说:
+       - 但是你会发现它是英文的，不用担心，现在我们就把它变成中文版。
+
+  - 大纲:
+      标题: 3. 汉化 Jupyter Lab
+      等级: 2
+  - 发言:
+       谁: 吴枫
+       说:
+       - |
+        在终端输入以下代码，然后按回车键运行。
+        ```python
+        pip3 install jupyterlab-language-pack-zh-CN
+        ```
+  - 图片:
+      地址: https://res.pandateacher.com/P7UYM9G51672387688791.png
+  - 发言:
+       谁: 吴枫
+       说:
+       - 现在我们需要刷新 Jupyter Lab 的网页界面，然后按照下图所示进行设置。
+  - 图片:
+      地址: https://res.pandateacher.com/DR18KL1P1672223880451.png
+  - 发言:
+       谁: 吴枫
+       说:
+       - 设置好后，你看到的界面就是全中文的了。
+  - 图片:
+      地址: https://res.pandateacher.com/E6WZV42U1672228012865.png
+
+  - 大纲:
+      标题: 4. 认识 Jupyter Lab
+      等级: 2
+  - 图片:
+      地址: https://res.pandateacher.com/WBEH4RLC1672228012975.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 右侧的选项卡称为**启动器**，你可以新建**notebook**、**console**、**teminal**或者**text文本**
+        - 当你创建了新的 notebook 或其他项目时，**启动器会消失**，如果你想再次**新建文档**，只需单击左上角的 **+** 按钮。
+  - 图片:
+      地址: https://static.cleword.cn/uploads/96247337/tuQ7PMiosEHtv1xgr-Tgl.gif
+  - 发言:
+      谁: 吴枫
+      说:
+        - 而左侧选项卡分别是：**文件浏览器**、**正在运行终端和内核**、**目录**、**插件管理器**。顶部是**主菜单**。
+  - 图片:
+      地址: https://res.pandateacher.com/S9XFKXYO1672228463413.png
+
+  - 发言:
+      谁: 吴枫
+      说:
+        - 如果你新建了很多个项目文件，在**文件浏览器**中就可以看到所有的文件列表。
+        - 那么当我们打开了很多个 .ipynb 文件的标签页，想把它们一次性都关掉时，**正在运行终端和内核选项中**提供了一个 全部关闭 的功能👇
+  - 图片:
+      地址: https://static.cleword.cn/uploads/96247337/ur-HmScSWexS26tMnEJtM.gif
+
+  - 发言:
+      谁: 吴枫
+      说:
+      - 当然，我们也可以使用鼠标右键点击 .ipynb 文件，对单个的文件进行操作。
+
+  - 图片:
+      地址: https://res.pandateacher.com/5K7UXGBL1672281571493.png
+
+  - 发言:
+      谁: 吴枫
+      说:
+      - 除了前面介绍的功能之外，还可以直接在页面 **新建文件夹**、**上传文件**、**刷新**。
+  - 图片:
+      地址: https://res.pandateacher.com/5R4QW1521672284523576.jpg
+
+  - 发言:
+      谁: 吴枫
+      说:
+      - 最后，我们打开【.ipynb 文件】之后会看到有这些功能：
+  - 图片:
+      地址: https://res.pandateacher.com/B7ZB4PKJ1672283948865.png
+
+  - 发言:
+      谁: 吴枫
+      说:
+      - 相信现在你已经对 Jupyter Lab 的功能有了基本的认识。
+      - 那么在运行代码之前，我们可以选择自己喜欢的**主题**——打开 **设置**，选择 **主题** 即可选择 **亮色** 或 **暗色** 两种主题样式。
+  - 图片:
+      地址: https://static.cleword.cn/uploads/96247337/skvOKsOmVFBh6Kr1Ts6by.gif
+  - 大纲:
+      标题: 5. 使用 Jupyter Lab 运行代码
+      等级: 2
+  - 发言:
+      谁: 吴枫
+      说:
+      - 大致了解了 Jupyter Lab 界面之后，我们现在就来动手写一写代码。
+      - 我再从头给你演示一遍👇
+  - 视频:
+      地址: https://res.pandateacher.com/VETE4EY31672288286334.mp4
+
+  - 发言: 
+      谁: 吴枫 
+      说:
+      - 在开篇时提到过，Jupyter 具有**交互性编程**的优点。
+      - 每次实验可以只跑一小个 Cell 里的代码，所见即所得，也能节省很多的时间成本。
+      - 而在 VSCode 中，每次实验都要把整个代码跑一遍，就会花费开发者很多时间。
+
+      - 交互性编程的优点还体现在Cell之间具有联通性。
+  - 图片: 
+      地址: https://static.cleword.cn/uploads/96247337/9IFxVtIgxTCHclf5IApI-.webp.gif
+
+  - 发言: 
+      谁: 吴枫 
+      说:
+      - 或许你发现了，我在第一个 Cell 中没有用 **print()** 而是直接写了**变量名**，运行之后也可以打印出结果。
+      - 而且在**第三个** Cell 中居然可以直接打印**第一个** Cell 中定义的变量。
+      - 在 Jupyter 中，我们可以只跑一个 Cell 里的代码，就可以看到结果，还可以多个 Cell 联合编写代码。
+      - 同时它也具有 VScode 等 IDE 中的**代码自动补全**功能，输入部分代码后按下 **Tab** 键即可自动补全，并且还能通过不同的颜色和图标显示出补全的类型。
+  - 图片:
+      地址: https://static.cleword.cn/uploads/96247337/EzvHZ7O0vkduYgSY-UA07.webp.gif
+  - 发言:
+      谁: 吴枫
+      说:
+      - 除此之外，它也同样具有**查看源码**、**调试代码**的功能
+      - 在函数或者变量后面添加一个问号 **?**，执行之后即可查看对应的详细文档，添加两个问号 **??**，则会显示详细的源代码信息。
+  - 视频:
+      地址: https://res.pandateacher.com/A8WW1VUT1672288286337.mp4
+  - 发言:
+      谁: 吴枫
+      说:
+      - 点击右上角的调试功能，然后给代码打好断点并运行，就可以对我们编写的代码进行调试。
+
+  - 图片:
+      地址: https://static.cleword.cn/uploads/96247337/K_zaY4zaEniQ3ft1q_WDB.gif
+
+  - 发言:
+      谁: 吴枫
+      说: 
+      - Jupyter Lab 还具有比 VScode 更加强大的**多窗口视图**功能，可以通过拖拽的方式自由的添加视图。
+
+  - 图片:
+      地址: https://static.cleword.cn/uploads/96247337/bXulJQGmZ63nh9LT60Egm.gif
+
+  - 发言:
+      谁: 吴枫
+      说:
+      - 还可以将输出的图片作为单独窗口查看
+  - 图片:
+      地址: https://static.cleword.cn/uploads/96247337/OsSYrG28zduLKWUg-NlJZ.gif
+
+  - 发言:
+      谁: 吴枫
+      说:
+      - 好了，关于 Jupyter Lab 的安装和介绍到这里就结束了。
+      - 接下来看看在 Jupyter Lab 运行代码的效果吧。
+  - 视频:
+      地址: https://res.pandateacher.com/CXMB1SOV1672392895482.mp4
+  - 发言:
+      谁: 吴枫
+      说:
+      - Jupyter Lab 已经安装完成，接下来就交给你去自由探索了。
+  - 撒花: 

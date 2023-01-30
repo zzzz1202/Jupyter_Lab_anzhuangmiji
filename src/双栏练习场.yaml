@@ -1,0 +1,108 @@
+$schema: Dialog
+
+对话:
+  标题: Jupyter Lab 安装
+
+
+  大纲列表:
+    - 标题: 1. 安装 Jupyter Lab
+      等级: 2
+    - 标题: 2. 打开 Jupyter Lab
+      等级: 2
+    - 标题: 3. 汉化 Jupyter Lab
+      等级: 2
+
+  人物列表:
+    - 姓名: 吴枫
+      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+  内容:
+  - 发言:
+       谁: 吴枫
+       说:
+        - 请先启动右边的云桌面，然后根据左边提示进行实操吧。
+
+
+  - 大纲:
+      标题: 1. 安装 Jupyter Lab
+      等级: 2
+  - 发言:
+       谁: 吴枫
+       说:
+       - 我们要在终端进行 Jupyter Lab 的安装，首先按照下图所示打开**终端**。
+  - 图片:
+      地址: https://res.pandateacher.com/77WZBJ9M1672308624120.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - |
+       进入终端后，输入如下安装命令，并按【回车键】开始安装。
+       ```python
+       pip install -i https://pypi.tuna.tsinghua.edu.cn/simple jupyterlab
+       ```
+  - 图片:
+      地址: https://res.pandateacher.com/VH4Q6Y8W1672211870391.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 安装成功后会如以上小图所示，出现【Succesfully installed】字样。(字体较小，需要认真寻找)
+      - 如果出现了黄色字体可以不用理会，但是出现【红色字体】报错则需要**重新运行**上面的安装指令。
+      - 成功安装后， Jupyter 会默认将工作目录放在安装位置，也就是C盘。
+      - 但是由于云桌面没有C盘以外的硬盘，所以我们将不会在云桌面进行工作目录的配置。
+
+  - 大纲:
+
+      标题: 2. 打开 Jupyter Lab
+      等级: 2
+  - 图片:
+      地址: https://res.pandateacher.com/HMS6CU4Q1672313110949.gif
+  - 发言:
+       谁: 吴枫
+       说:
+       - |
+        在Win键旁边的搜索框输入以下文字，再点击同名程序打开。
+        ```python
+        jupyter lab
+        ```
+
+  - 发言:
+       谁: 吴枫
+       说:
+       - 然后等待弹出的网页加载完成，即可打开你的 Jupyter Lab。
+  - 图片:
+      地址: https://res.pandateacher.com/M2LK8BPZ1672222764357.png
+  - 发言:
+       谁: 吴枫
+       说:
+       - 但是你会发现它是英文的，不用担心，现在我们就把它变成中文版。
+
+  - 大纲:
+      标题: 3. 汉化 Jupyter Lab
+      等级: 2
+  - 发言:
+       谁: 吴枫
+       说:
+       - 我们需要再次打开搜索框输入【cmd】，打开终端。
+  - 图片:
+      地址: https://res.pandateacher.com/77WZBJ9M1672308624120.png
+  - 发言:
+       谁: 吴枫
+       说:  
+       - |
+        然后在终端输入以下代码，然后按回车键运行。
+        ```python
+        pip install jupyterlab-language-pack-zh-CN
+        ```
+  - 图片:
+      地址: https://res.pandateacher.com/8DEQYDB51672313968865.png
+  - 发言:
+       谁: 吴枫
+       说:
+       - 现在我们需要刷新 Jupyter Lab 的网页界面，然后按照下图所示进行设置。
+  - 图片:
+      地址: https://res.pandateacher.com/DR18KL1P1672223880451.png
+  - 发言:
+       谁: 吴枫
+       说:
+       - 设置好后，你看到的界面就是全中文的了。
+  - 图片:
+      地址: https://res.pandateacher.com/E6WZV42U1672228012865.png
